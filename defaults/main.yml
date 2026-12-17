@@ -18,6 +18,7 @@ firefox_default_locale: en-GB
 
 firefox_trusted_certs_file: /etc/ssl/certs/ca-certificates.crt
 
+firefox_vnc_patch: true
 firefox_profile_names:
   - vnc0
   - vnc1
