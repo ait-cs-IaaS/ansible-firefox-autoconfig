@@ -135,3 +135,4 @@
     backup: true
     regexp: ^.+exec \$MOZ_LIBDIR/\$MOZ_APP_NAME.*$
     replace: '    exec $MOZ_LIBDIR/$MOZ_APP_NAME --no-remote -P "vnc$(echo "$DISPLAY" | tr -d :)" "$@"'
+  when: firefox_vnc_patch
